@@ -25,3 +25,5 @@ These are some of the most important graph applications:
 9. **Bitcoin transaction graphs**: The Blockchain is an interesting graph that is often analyzed in the cryptocurrency space. Another insightful graph arises when you use Bitcoin wallets as vertices and transactions between wallets as edges. The resulting graph reflects the money flow between Bitcoin wallets. This graph is critical to learning about global money flow patterns.
 
 So, without a shadow of a doubt, a profound knowledge of graphs and graph algorithms is a crucial part of your education as a programmer.
+
+<br><br><br><br>
